@@ -250,15 +250,6 @@ python alert_triage_ai.py --alert-id ALT-2024-001
 
 ---
 
-## 👤 Author
-
-**Taiwo Oloyede Olawale**
-Cybersecurity Instructor & CTI Analyst | Lagos, Nigeria
-CompTIA Security+ | eJPT | Fortinet NSE 1–3 | ISO/IEC 27001 | **SOCRadar CTI**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/taiwo-oloyede)
-
 ---
 
 > ⚠️ **Disclaimer:** All IOC data used in this lab is either synthetic or sourced from publicly available threat intelligence feeds. No real victim data is included. API keys are never committed to this repository.

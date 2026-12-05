@@ -1,0 +1,35 @@
+# ============================================================
+# enrichment_config.yml — API Key Configuration Template
+# ============================================================
+# Copy this file to enrichment_config.yml and fill in your keys.
+# NEVER commit enrichment_config.yml to git.
+# enrichment_config.yml is listed in .gitignore.
+# ============================================================
+
+apis:
+  # VirusTotal — https://www.virustotal.com/gui/my-apikey
+  virustotal: "YOUR_VT_API_KEY_HERE"
+
+  # AbuseIPDB — https://www.abuseipdb.com/account/api
+  abuseipdb: "YOUR_ABUSEIPDB_API_KEY_HERE"
+
+  # Shodan — https://account.shodan.io/
+  shodan: "YOUR_SHODAN_API_KEY_HERE"
+
+  # OTX AlienVault — https://otx.alienvault.com/api/v1/user/me
+  otx: "YOUR_OTX_API_KEY_HERE"
+
+# Optional: SOCRadar API (if using SOCRadar's API directly)
+# socradar:
+#   api_key: "YOUR_SOCRADAR_API_KEY_HERE"
+#   base_url: "https://platform.socradar.com/api/v2"
+
+# Enrichment settings
+settings:
+  rate_limit_delay: 0.5      # Seconds between API calls
+  timeout:          10       # HTTP timeout in seconds
+  max_retries:      3        # Retry on transient errors
+  threat_score_threshold:
+    critical: 75
+    high:     50
+    medium:   25
